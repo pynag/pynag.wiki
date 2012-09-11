@@ -1,0 +1,42 @@
+# Introduction
+
+You can either use the released version from [http://code.google.com/p/pynag/downloads/list Downloads] or clone from git.
+
+# Straight from git
+
+## Clone the code from git
+```
+git clone https://code.google.com/p/pynag/ 
+```
+
+## Build the source
+```
+cd pynag
+python setup.py build
+```
+
+## Install
+```
+sudo python setup.py install
+```
+
+# From released tarball
+
+## Download the source code
+Find the most recent tarball from [http://code.google.com/p/pynag/downloads/list Downloads], today [http://pynag.googlecode.com/files/pynag-0.4.1.tar.gz pynag-0.4.1.tar.gz]
+eg:
+```
+wget http://pynag.googlecode.com/files/pynag-0.4.1.tar.gz
+```
+
+## Build the source
+```
+cd pynag-0.4.1
+python setup.py build
+```
+
+## Install
+```
+sudo python setup.py install
+```
+
