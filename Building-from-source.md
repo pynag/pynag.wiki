@@ -1,6 +1,6 @@
 # Introduction
 
-You can either use the released version from [Downloads](http://code.google.com/p/pynag/downloads/list) or clone from git.
+You can either use the released version from [Downloads](/pynag/pynag/downloads) or clone from git.
 
 # Straight from git
 
@@ -23,10 +23,10 @@ sudo python setup.py install
 # From released tarball
 
 ## Download the source code
-Find the most recent tarball from [Downloads](http://code.google.com/p/pynag/downloads/list), today [pynag-0.4.1.tar.gz](http://pynag.googlecode.com/files/pynag-0.4.1.tar.gz)
+Find the most recent tarball from [Downloads](/pynag/pynag/downloads), today [pynag-0.4.1.tar.gz](/downloads/pynag/pynag/pynag-0.4.5.tar.gz)
 eg:
 ```
-wget http://pynag.googlecode.com/files/pynag-0.4.1.tar.gz
+wget https://github.com/downloads/pynag/pynag/pynag-0.4.5.tar.gz
 ```
 
 ## Build the source
