@@ -1,7 +1,7 @@
 # Install
 How to get pynag onto your machine
 * [Building from source]
-* Installing from RPM
+* [Installing from RPM](Installing from RPM)
 * Installing with pip
 * RPM Install
 
