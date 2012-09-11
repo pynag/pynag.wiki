@@ -1,12 +1,12 @@
 # Introduction
 
-You can either use the released version from [http://code.google.com/p/pynag/downloads/list Downloads] or clone from git.
+You can either use the released version from [http://code.google.com/p/pynag/downloads/list](Downloads) or clone from git.
 
 # Straight from git
 
 ## Clone the code from git
 ```
-git clone https://code.google.com/p/pynag/ 
+git clone git://github.com/pynag/pynag.git 
 ```
 
 ## Build the source
