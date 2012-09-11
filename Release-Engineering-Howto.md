@@ -39,3 +39,6 @@ git tag -s pynag-#.#.#-1
 ## Update freshmeat/freecode information
 
 ## Update exchange.nagios.org
+
+## Update wiki
+https://github.com/pynag/pynag/wiki/Building-from-source
