@@ -1,16 +1,16 @@
 # Install
 How to get pynag onto your machine
-* [Building from source]
+* [Building from source](wiki/Building-from-source)
 * [Installing from RPM](wiki/Installing-from-RPM)
-* Installing with pip
-* RPM Install
+* [Installing with pip](wiki/Installing-with-pip)
+* [RPM Install](wiki/RPM-Install)
 
 # Usage
-* Config Parser (pynag.Parsers)
-* Model
-* Plugin Usage
-* Using Passive Plugin
+* [Config Parser (pynag.Parsers)](wiki/Config-Parser-(pynag.Parsers))
+* [Model](wiki/Model)
+* [Plugin Usage](wiki/Plugin-Usage)
+* [Using Passive Plugin](wiki/Using-Passive-Plugin)
 
 # Development
-* Release Engineering Howto
+* [Release Engineering Howto](wiki/Release-Engineering-Howto)
 
