@@ -1,0 +1,41 @@
+_DRAFT_
+
+# Pre-Requirements
+
+  * *[<font color="red">MUST</font>] Update CHANGES file*
+  * *[<font color="red">MUST</font>] Update Version numbers*
+  * *[<font color="#bb0">SHOULD</font>] Make sure docs and man pages have been updated*
+
+
+
+# Details
+
+## Update Version number
+```
+vim Makefile
+vim pynag/__init__.py
+vim pynag.spec
+vim debian/changelog
+```
+
+## Tag Release
+```
+git tag -s pynag-#.#.#-1
+```
+
+## Create source tarball
+```
+./setup.py sdist
+```
+
+## Upload tarball to googlecode
+  * Copy the relevant version info text from the CHANGES file to the description of the tarball.
+
+## Upload to pypi
+```
+./setup.py upload
+```
+
+## Update freshmeat/freecode information
+
+## Update exchange.nagios.org
