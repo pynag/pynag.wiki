@@ -34,7 +34,7 @@ git tag -s pynag-#.#.#-1
 
 ## Upload to pypi
 ```
-./setup.py upload
+./setup.py sdist upload
 ```
 
 ## Update freshmeat/freecode information
