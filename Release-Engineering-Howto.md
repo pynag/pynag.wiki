@@ -28,8 +28,9 @@ git tag -s pynag-#.#.#-1
 ./setup.py sdist
 ```
 
-## Upload tarball to googlecode
+## Upload tarball to googlecode and github
   * Copy the relevant version info text from the CHANGES file to the description of the tarball.
+
 
 ## Upload to pypi
 ```
