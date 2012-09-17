@@ -38,9 +38,10 @@ git tag -s pynag-#.#.#-1
 ```
 
 ## Update freshmeat/freecode information
-Login and "Submit new release", paste relvant section from CHANGES into Release Notes.
+Login and "Submit new release", include short description of what was changed in Release Notes.
 
 ## Update exchange.nagios.org
+Edit pynag listing.
 
 ## Update wiki
 https://github.com/pynag/pynag/wiki/Building-from-source
