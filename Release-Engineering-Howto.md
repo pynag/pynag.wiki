@@ -38,6 +38,7 @@ git tag -s pynag-#.#.#-1
 ```
 
 ## Update freshmeat/freecode information
+Login and "Submit new release", paste relvant section from CHANGES into Release Notes.
 
 ## Update exchange.nagios.org
 
