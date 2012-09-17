@@ -23,10 +23,10 @@ sudo python setup.py install
 # From released tarball
 
 ## Download the source code
-Find the most recent tarball from [Downloads](/pynag/pynag/downloads), today [pynag-0.4.5.tar.gz](/downloads/pynag/pynag/pynag-0.4.5.tar.gz)
+Find the most recent tarball from [Downloads](/pynag/pynag/downloads), today [pynag-0.4.5.tar.gz](/downloads/pynag/pynag/pynag-0.4.6.tar.gz)
 eg:
 ```
-wget https://github.com/downloads/pynag/pynag/pynag-0.4.5.tar.gz
+wget https://github.com/downloads/pynag/pynag/pynag-0.4.6.tar.gz
 ```
 
 ## Build the source
