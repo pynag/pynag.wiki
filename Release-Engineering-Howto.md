@@ -23,19 +23,14 @@ vim debian.upstream/changelog
 git tag -s pynag-#.#.#-1
 ```
 
-## Create source tarball
-```
-./setup.py sdist
-```
-
-## Upload tarball to googlecode and github
-  * Copy the relevant version info text from the CHANGES file to the description of the tarball.
-
-
-## Upload to pypi
+## Create source tarball and upload to pypi
 ```
 ./setup.py sdist upload
 ```
+
+## Upload tarball to googlecode
+  * Copy the relevant version info text from the CHANGES file to the description of the tarball.
+
 
 ## Update freshmeat/freecode information
 Login and "Submit new release", include short description of what was changed in Release Notes.
