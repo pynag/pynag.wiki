@@ -31,7 +31,7 @@ wget http://pypi.python.org/packages/source/p/pynag/pynag-0.4.8.tar.gz
 
 ## Build the source
 ```
-cd pynag-0.4.1
+cd pynag-0.4.8
 python setup.py build
 ```
 
