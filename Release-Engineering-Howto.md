@@ -15,7 +15,7 @@ _DRAFT_
 vim Makefile
 vim pynag/__init__.py
 vim pynag.spec
-vim debian/changelog
+vim debian.upstream/changelog
 ```
 
 ## Tag Release
