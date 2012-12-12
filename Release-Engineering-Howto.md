@@ -38,6 +38,9 @@ Login and "Submit new release", include short description of what was changed in
 ## Update exchange.nagios.org
 Edit pynag listing.
 
+## Update monitoringexchange.org
+Edit pynag listing
+
 ## Update wiki
 https://github.com/pynag/pynag/wiki/Building-from-source
 
