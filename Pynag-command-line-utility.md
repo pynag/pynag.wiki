@@ -15,6 +15,69 @@ Available subcommands:
   version       Output version information and exit
 </pre>
 
+# Examples
+
+## Searching and printing objects
+Listing all objects that have host_name=localhost:
+<pre>
+$ pynag list where host_name=localhost
+object_type         shortname           filename            
+--------------------------------------------------------------------------------
+host                localhost           /etc/nagios3/conf.d/check_mk/check_mk_objects.cfg
+service             localhost/nagios.cfg/etc/nagios3/conf.d/check_mk/check_mk_objects.cfg
+service             localhost/CUPS Queue Canon-iP2700-series/etc/nagios3/conf.d/check_mk/check_mk_objects.cfg
+service             localhost/CPU load  /etc/nagios3/conf.d/check_mk/check_mk_objects.cfg
+service             localhost/Number of threads/etc/nagios3/conf.d/check_mk/check_mk_objects.cfg
+service             localhost/CUPS Queue 2h-mid-lj9500-litur/etc/nagios3/conf.d/check_mk/check_mk_objects.cfg
+service             localhost/CUPS Queue Canon-iP2600-series/etc/nagios3/conf.d/check_mk/check_mk_objects.cfg
+service             localhost/CUPS Queue HP-Color-LaserJet-3800/etc/nagios3/conf.d/check_mk/check_mk_objects.cfg
+service             localhost/CUPS Queue HP-LaserJet-4300/etc/nagios3/conf.d/check_mk/check_mk_objects.cfg
+service             localhost/fs_/      /etc/nagios3/conf.d/check_mk/check_mk_objects.cfg
+service             localhost/Disk IO SUMMARY/etc/nagios3/conf.d/check_mk/check_mk_objects.cfg
+service             localhost/Kernel Context Switches/etc/nagios3/conf.d/check_mk/check_mk_objects.cfg
+service             localhost/Kernel Major Page Faults/etc/nagios3/conf.d/check_mk/check_mk_objects.cfg
+service             localhost/Kernel Process Creations/etc/nagios3/conf.d/check_mk/check_mk_objects.cfg
+service             localhost/CPU utilization/etc/nagios3/conf.d/check_mk/check_mk_objects.cfg
+service             localhost/Memory used/etc/nagios3/conf.d/check_mk/check_mk_objects.cfg
+service             localhost/Mount options of //etc/nagios3/conf.d/check_mk/check_mk_objects.cfg
+service             localhost/http://localhost/test/etc/nagios3/conf.d/check_mk/check_mk_objects.cfg
+service             localhost/Postfix Queue/etc/nagios3/conf.d/check_mk/check_mk_objects.cfg
+service             localhost/TCP Connections/etc/nagios3/conf.d/check_mk/check_mk_objects.cfg
+service             localhost/Uptime    /etc/nagios3/conf.d/check_mk/check_mk_objects.cfg
+service             localhost/Check_MK  /etc/nagios3/conf.d/check_mk/check_mk_objects.cfg
+----------22 objects matches search condition-----------------------------------
+</pre>
+
+By default the following attributes are printed: object_type,shortname, filename. If you want more control over what attributes are printed, you specify them before the where statement like so:
+<pre>
+$ pynag list object_type shortname where host_name=localhost
+object_type         shortname           
+--------------------------------------------------------------------------------
+host                localhost           
+service             localhost/nagios.cfg
+service             localhost/CUPS Queue Canon-iP2700-series
+service             localhost/CPU load  
+service             localhost/Number of threads
+service             localhost/CUPS Queue 2h-mid-lj9500-litur
+service             localhost/CUPS Queue Canon-iP2600-series
+service             localhost/CUPS Queue HP-Color-LaserJet-3800
+service             localhost/CUPS Queue HP-LaserJet-4300
+service             localhost/fs_/      
+service             localhost/Disk IO SUMMARY
+service             localhost/Kernel Context Switches
+service             localhost/Kernel Major Page Faults
+service             localhost/Kernel Process Creations
+service             localhost/CPU utilization
+service             localhost/Memory used
+service             localhost/Mount options of /
+service             localhost/http://localhost/test
+service             localhost/Postfix Queue
+service             localhost/TCP Connections
+service             localhost/Uptime    
+service             localhost/Check_MK  
+</pre>
+
+## Updating objects
 # WHERE Statements
 Some Subcommands use WHERE statements to filter which objects to work with.  Where has
 certain similarity with SQL syntax.
