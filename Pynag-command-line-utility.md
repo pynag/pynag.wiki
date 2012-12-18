@@ -15,43 +15,41 @@ Available subcommands:
   version       Output version information and exit
 </pre>
 
-# Where Statements
-WHERE statements
-       Some Subcommands use WHERE statements to filter which objects to work with.  Where has
-       certain similarity with SQL syntax.
+# WHERE Statements
+Some Subcommands use WHERE statements to filter which objects to work with.  Where has
+certain similarity with SQL syntax.
 
-       Syntax:
+Syntax:
 
-               WHERE <attr=value> [AND attr=value] [OR attr=value] [another where statement]
+    WHERE <attr=value> [AND attr=value] [OR attr=value] [another where statement]
 
-       where "attr" is any nagios attribute (i.e. host_name or service_description).
+where "attr" is any nagios attribute (i.e. host_name or service_description).
 
-       Example:
+Example:
 
-               pynag list WHERE host_name=localhost and object_type=service
-               pynag list WHERE object_type=host or object_type=service
+    pynag list WHERE host_name=localhost and object_type=service
+    pynag list WHERE object_type=host or object_type=service
 
-       Any search attributes have the same syntax as the pynag filter. For example these work
-       just fine:
+Any search attributes have the same syntax as the pynag filter. For example these work just fine:
 
-               pynag list WHERE host_name__contains=production
-               pynag list WHERE host_name__startswith=prod
-               pynag list WHERE host_name__notcontains=test
-               pynag list host_name address WHERE address__exists=True
-               pynag list host_name WHERE register__isnot=0
+    pynag list WHERE host_name__contains=production
+    pynag list WHERE host_name__startswith=prod
+    pynag list WHERE host_name__notcontains=test
+    pynag list host_name address WHERE address__exists=True
+    pynag list host_name WHERE register__isnot=0
 
-       The pynag filter supports few parameters that are not just attributes. Example:
+The pynag filter supports few parameters that are not just attributes. Example:
 
-               filename                 -- The filename which the object belongs to
-               id                       -- pynag unique identifier for the object
-               effective_command_line   -- command which nagios will execute
+    filename                 -- The filename which the object belongs to
+    id                       -- pynag unique identifier for the object
+    effective_command_line   -- command which nagios will execute
 
-       Of course these can be combined with the pynag filter syntax:
+Of course these can be combined with the pynag filter syntax:
 
-               pynag list where filename__startswith=/etc/nagios/conf.d/
-               pynag list host_name service_description effective_command_line
+    pynag list where filename__startswith=/etc/nagios/conf.d/
+    pynag list host_name service_description effective_command_line
 
-       For detailed description of the filter see pydoc for pynag.Model.ObjectDefintion.filter()
+For detailed description of the filter see pydoc for pynag.Model.ObjectDefintion.filter()
 
 
 # Writing scripts around pynag command line utility
