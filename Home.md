@@ -6,6 +6,7 @@ How to get pynag onto your machine
 * [RPM Install](wiki/RPM-Install)
 
 # Usage
+* [pynag command line utility](wiki/pynag-commandline-utility)
 * [Config Parser (pynag.Parsers)](wiki/Config-Parser-%28pynag.Parsers%29)
 * [Model](wiki/Model)
 * [Plugin Usage](wiki/Plugin-Usage)
