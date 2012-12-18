@@ -48,7 +48,9 @@ service             localhost/Check_MK  /etc/nagios3/conf.d/check_mk/check_mk_ob
 ----------22 objects matches search condition-----------------------------------
 </pre>
 
-By default the following attributes are printed: object_type,shortname, filename. If you want more control over what attributes are printed, you specify them before the where statement like so:
+By default the following attributes are printed: object_type,shortname, filename.
+
+If you want more control over what attributes are printed, you specify them before the where statement like so:
 <pre>
 # pynag list host_name service_description where object_type=service and host_name=remotehost.example.com and register=1
 
@@ -83,6 +85,7 @@ echo ok | perfdata=1
 /usr/lib/nagios/plugins/check_nrpe -u -H 127.0.0.1 -c check_swap -a 50 20
 /usr/lib/nagios/plugins/check_nrpe -H 127.0.0.1 -c check_cpu
 ----------10 objects matches search condition-----------------------------------
+</pre>
 
 Print full configuration of all your objects:
 <pre>
@@ -99,6 +102,19 @@ pynag update set host_name=new_host_name where host_name=old_host_name and objec
 Rename a host and all its services:
 <pre>
 pynag update set host_name=new_host_name where host_name=old_host_name
+</pre>
+
+## Creating new objects
+<pre>
+$ pynag add service use=generic-service host_name=remotehost.example.com service_description=http check_command=check_http 
+Object saved to /etc/nagios3/pynag/services/remotehost.example.com/http.cfg
+</pre>
+By default pynag add will try to put services next to their host definitions. If you want to control where new objects are created use the _--filename_ attribute.
+
+## Editing nagios.cfg
+<pre>
+# pynag config --set event_broker_options=1
+# pyang config --get event_broker_options
 </pre>
 
 
@@ -177,4 +193,3 @@ service;localhost/TCP Connections
 service;localhost/Uptime
 service;localhost/Check_MK
 </pre>
-
