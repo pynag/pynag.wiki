@@ -118,6 +118,26 @@ By default pynag add will try to put services next to their host definitions. If
 </pre>
 
 
+## Getting status information with mk livestatus
+pynag has a wrappera around mk livestatus so if you have livestatus broker module installed you can query livestatus directly from pynag.
+
+<pre>
+$ pynag livestatus --get services --filter "host_name = remotehost.example.com" --columns "state host_name service_description" --limit 2
+state                host_name            service_description 
+--------------------------------------------------------------------------------
+0                    remotehost.example.com Uptime              
+0                    remotehost.example.com Time                
+----------2 objects matches search condition------------------------------------
+</pre>
+
+If you already have a livestatus query string handy that you want to test from the commandline you can specify them directly as arguments:
+
+<pre>
+ pynag livestatus "GET services" "Filter: host_name = remotehost.example.com" "Columns: state host_name service_description" "Limit: 2"
+</pre>
+
+
+
 # WHERE Statements
 Some Subcommands use WHERE statements to filter which objects to work with.  Where has
 certain similarity with SQL syntax.
