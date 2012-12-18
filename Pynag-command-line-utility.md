@@ -50,34 +50,58 @@ service             localhost/Check_MK  /etc/nagios3/conf.d/check_mk/check_mk_ob
 
 By default the following attributes are printed: object_type,shortname, filename. If you want more control over what attributes are printed, you specify them before the where statement like so:
 <pre>
-$ pynag list object_type shortname where host_name=localhost
-object_type         shortname           
+# pynag list host_name service_description where object_type=service and host_name=remotehost.example.com and register=1
+
+host_name            service_description 
 --------------------------------------------------------------------------------
-host                localhost           
-service             localhost/nagios.cfg
-service             localhost/CUPS Queue Canon-iP2700-series
-service             localhost/CPU load  
-service             localhost/Number of threads
-service             localhost/CUPS Queue 2h-mid-lj9500-litur
-service             localhost/CUPS Queue Canon-iP2600-series
-service             localhost/CUPS Queue HP-Color-LaserJet-3800
-service             localhost/CUPS Queue HP-LaserJet-4300
-service             localhost/fs_/      
-service             localhost/Disk IO SUMMARY
-service             localhost/Kernel Context Switches
-service             localhost/Kernel Major Page Faults
-service             localhost/Kernel Process Creations
-service             localhost/CPU utilization
-service             localhost/Memory used
-service             localhost/Mount options of /
-service             localhost/http://localhost/test
-service             localhost/Postfix Queue
-service             localhost/TCP Connections
-service             localhost/Uptime    
-service             localhost/Check_MK  
+remotehost.example.com Ping                
+remotehost.example.com Disk Usage          
+remotehost.example.com Load                
+remotehost.example.com Uptime              
+remotehost.example.com Running Processes   
+remotehost.example.com Time                
+remotehost.example.com Process crond       
+remotehost.example.com SSH Connectivity    
+remotehost.example.com Swap Usage          
+remotehost.example.com CPU Utilization     
+----------10 objects matches search condition-----------------------------------
+</pre>
+
+Get effective command line for all services on remotehost.example.com:
+<pre>
+# pynag list effective_command_line where object_type=service and host_name=remotehost.example.com and register=1
+effective_command_line
+--------------------------------------------------------------------------------
+/usr/lib/nagios/plugins/check_ping -H 127.0.0.1 -w '100.0,20%' -c '500.0,40%'
+/usr/lib/nagios/plugins/check_disks.pl -H 127.0.0.1  -v        
+/usr/lib/nagios/plugins/check_nrpe -H 127.0.0.1 -c check_load -a '15,15,15' '30,30,30'
+/usr/lib/nagios/plugins/check_uptime.sh -H 127.0.0.1
+/usr/lib/nagios/plugins/check_nrpe -H 127.0.0.1 -c check_total_procs -a '500' '1000'
+/usr/lib/nagios/plugins/check_time.sh -H 127.0.0.1 -w 60 -c 86400
+/usr/lib/nagios/plugins/check_nrpe -u -H 127.0.0.1 -c check_procs -a 1: :10 crond
+echo ok | perfdata=1
+/usr/lib/nagios/plugins/check_nrpe -u -H 127.0.0.1 -c check_swap -a 50 20
+/usr/lib/nagios/plugins/check_nrpe -H 127.0.0.1 -c check_cpu
+----------10 objects matches search condition-----------------------------------
+
+Print full configuration of all your objects:
+<pre>
+# pynag list --print
 </pre>
 
 ## Updating objects
+
+Rename a host to something else:
+<pre>
+pynag update set host_name=new_host_name where host_name=old_host_name and object_type=host
+</pre>
+
+Rename a host and all its services:
+<pre>
+pynag update set host_name=new_host_name where host_name=old_host_name
+</pre>
+
+
 # WHERE Statements
 Some Subcommands use WHERE statements to filter which objects to work with.  Where has
 certain similarity with SQL syntax.
