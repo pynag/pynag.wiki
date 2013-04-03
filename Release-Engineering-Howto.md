@@ -32,6 +32,11 @@ git tag -s pynag-#.#.#-1
   * Copy the relevant version info text from the CHANGES file to the description of the tarball.
 
 
+## Update debian archives
+  * svn co svn+ssh://palli-guest@svn.debian.org/svn/python-modules/packages/pynag/trunk
+  * cd trunk; uscan
+  * dch -i 
+
 ## Update freshmeat/freecode information
 Login and "Submit new release", include short description of what was changed in Release Notes.
 
