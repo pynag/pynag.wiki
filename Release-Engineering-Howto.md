@@ -33,9 +33,19 @@ tito tag --no-auto-changelog --use-version=0.#.#
 
 
 ## Update debian archives
-  * svn co svn+ssh://palli-guest@svn.debian.org/svn/python-modules/packages/pynag/trunk
-  * cd trunk; uscan
-  * dch -i 
+```
+svn co svn+ssh://palli-guest@svn.debian.org/svn/python-modules/packages/pynag/trunk
+cd trunk
+uscan --force-download # Download tarball from google code
+dch -i  # create a new changelog entry
+# build a test package and then run lintian to make sure everything checks out
+svn-do debuild -us -uc -S &&\
+pbuilder-dist unstable ../build-area/pynag*dsc &&\
+lintian -EvIL +pedantic ../build-area/*changes
+
+# If everything checks out, lets commit our changes:
+svn ci -m "New upstream release"
+```
 
 ## Update freshmeat/freecode information
 Login and "Submit new release", include short description of what was changed in Release Notes.
