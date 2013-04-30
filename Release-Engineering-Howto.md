@@ -52,6 +52,9 @@ svn-do debuild -us -uc -S &&\
 pbuilder-dist unstable ../build-area/pynag*dsc &&\
 lintian -EvIL +pedantic ../build-area/*changes
 
+# Install and test package:
+dpkg -i ../build-area/pynag*deb
+
 # If everything checks out, lets commit our changes:
 svn ci debian/changelog -m "New upstream release" 
 ```
