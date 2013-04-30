@@ -33,18 +33,27 @@ tito tag --no-auto-changelog --use-version=0.#.#
 
 
 ## Update debian archives
+In order to update the debian archives you need a build environment set up:
 ```
-svn co svn+ssh://palli-guest@svn.debian.org/svn/python-modules/packages/pynag/trunk
-cd trunk
-uscan --force-download # Download tarball from google code
-dch -i  # create a new changelog entry
+apt-get install subversion svn-buildpackage pbuilder ubuntu-dev-tools
+pbuilder-dist unstable create
+```
+For every new release of pynag run:
+```
+svn co svn+ssh://palli-guest@svn.debian.org/svn/python-modules/packages/pynag/trunk pynag
+cd pynag
+# Download tarball from google code
+mkdir -p ../tarballs
+uscan --force-download --dest-dir ../tarballs
+# create a new changelog entry
+dch -i 
 # build a test package and then run lintian to make sure everything checks out
 svn-do debuild -us -uc -S &&\
 pbuilder-dist unstable ../build-area/pynag*dsc &&\
 lintian -EvIL +pedantic ../build-area/*changes
 
 # If everything checks out, lets commit our changes:
-svn ci -m "New upstream release"
+svn ci debian/changelog -m "New upstream release" 
 ```
 
 ## Update freshmeat/freecode information
