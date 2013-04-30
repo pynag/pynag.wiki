@@ -20,7 +20,7 @@ vim debian.upstream/changelog
 
 ## Tag Release
 ```
-git tag -s pynag-#.#.#-1
+tito tag --no-auto-changelog --use-version=0.#.#
 ```
 
 ## Create source tarball and upload to pypi
