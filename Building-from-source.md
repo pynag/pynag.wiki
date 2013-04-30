@@ -23,15 +23,15 @@ sudo python setup.py install
 # From released tarball
 
 ## Download the source code
-Find the most recent tarball from [pypi.python.org](http://pypi.python.org/pypi/pynag/), today [pynag-0.4.8.tar.gz](http://pypi.python.org/packages/source/p/pynag/pynag-0.4.8.tar.gz)
+Find the most recent tarball from [pypi.python.org](http://pypi.python.org/pypi/pynag/), today [pynag-0.4.9.tar.gz](http://pypi.python.org/packages/source/p/pynag/pynag-0.4.9.tar.gz)
 eg:
 ```
-wget http://pypi.python.org/packages/source/p/pynag/pynag-0.4.8.tar.gz
+wget http://pypi.python.org/packages/source/p/pynag/pynag-0.4.9.tar.gz
 ```
 
 ## Build the source
 ```
-cd pynag-0.4.8
+cd pynag-0.4.9
 python setup.py build
 ```
 
