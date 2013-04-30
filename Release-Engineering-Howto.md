@@ -50,10 +50,10 @@ dch -i
 # build a test package and then run lintian to make sure everything checks out
 svn-do debuild -us -uc -S &&\
 pbuilder-dist unstable ../build-area/pynag*dsc &&\
-lintian -EvIL +pedantic ../build-area/*changes
+lintian -EvIL +pedantic ~/pbuilder/unstable_result/*changes
 
 # Install and test package:
-dpkg -i ../build-area/pynag*deb
+debi ~/pbuilder/unstable_result/*changes
 
 # If everything checks out, lets commit our changes:
 svn ci debian/changelog -m "New upstream release" 
