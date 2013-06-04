@@ -105,6 +105,6 @@ Options:
 And you can specify thresholds dynamically from the command-line:
 
 ```
-$ python check_load.py --th metric=load1,ok=0..1,warning=1..5,critical=5..inf
+# python check_load.py --th metric=load1,ok=0..1,warning=1..5,critical=5..inf
 OK - Load: 0.94 1.07 1.06 1/747 23202 | 'load1'=0.94;1..5;5..inf;; 'load5'=1.07;;;; 'load15'=1.06;;;; 'running_processes'=1;;;; 'total_processes'=747;;;;
 ```
