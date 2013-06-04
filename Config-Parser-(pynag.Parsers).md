@@ -1,6 +1,5 @@
-# READ THIS FIRST
 
-You probably want to be reading about [pynag.Model](wiki/pynag.Model) which is a more pythonic way of editing Nagios configuration file.
+READ THIS FIRST: You probably want to be reading about [pynag.Model](wiki/pynag.Model) which is a more pythonic way of editing Nagios configuration file.
 
 # Introduction
 
@@ -141,4 +140,3 @@ define service {
 }
 
 ```
-
