@@ -4,9 +4,20 @@ PluginHelper is a convenience class that removes a lot of the repetition of writ
 
 ### Example Code
 
+Consider this quick boilerplate for 'bare minimum' example on using the PluginHelper. For more description on what on what each statement does, look at the more detailed check_load.py below.
+
+```
+from pynag.Plugins import PluginHelper,ok,warning,critical,unknown
+helper = PluginHelper()
+helper.parse_arguments()
+helper.status(warning)
+helper.add_summary("hello world.")
+helper.add_metric("example_perfdata=1;2..5;5..10")
+helper.check_all_metrics()
+helper.exit()
+```
+
 As an example. Lets take a look at check_load.py from examples/Plugins/check_load.py
-
-
 
 ```
 # check_load.py - Check load average. Thresholds can be specified from the commandline
