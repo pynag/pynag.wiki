@@ -1,3 +1,7 @@
+# READ THIS FIRST
+
+You probably want to be reading about [pynag.Model](wiki/pynag.Model) which is a more pythonic way of editing Nagios configuration file.
+
 # Introduction
 
 This module is meant to make automating nagios tasks easy.  No database is required.  All parsing is done directly from the nagios configuration files.
