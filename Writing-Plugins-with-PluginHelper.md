@@ -2,9 +2,12 @@ PluginHelper is a convenience class that removes a lot of the repetition of writ
 
 
 
-# An Example: check_load.py
+### Example Code
 
-## Code
+As an example. Lets take a look at check_load.py from examples/Plugins/check_load.py
+
+
+
 ```
 # check_load.py - Check load average. Thresholds can be specified from the commandline
 
@@ -105,19 +108,15 @@ helper.check_all_metrics()
 helper.exit()
 ```
 
-## Example output
-
-Running without parameters
-
+Here is the output when running the plugin with no parameters
 ```
- python check_load.py 
+# python check_load.py 
 OK - Load: 1.22 1.14 1.08 1/889 19283 | 'load1'=1.22;;;; 'load5'=1.14;;;; 'load15'=1.08;;;; 'running_processes'=1;;;; 'total_processes'=889;;;;
 ```
 
-output from --help
-
+You can also run the plugin with --help and see the options we get automatically
 ```
-$ python check_load.py --help
+# python check_load.py --help
 Usage: check_load.py [options]
 
 Options:
@@ -136,7 +135,8 @@ Options:
     --legacy            Output perfdata in legacy format
 ```
 
-Specifying thresholds
+And you can specify thresholds dynamically from the command-line:
+
 ```
 $ python check_load.py --th metric=load1,ok=0..1,warning=1..5,critical=5..inf
 OK - Load: 0.94 1.07 1.06 1/747 23202 | 'load1'=0.94;1..5;5..inf;; 'load5'=1.07;;;; 'load15'=1.06;;;; 'running_processes'=1;;;; 'total_processes'=747;;;;
