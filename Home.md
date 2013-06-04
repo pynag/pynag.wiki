@@ -9,8 +9,7 @@ How to get pynag onto your machine
 * [pynag command line utility](wiki/Pynag-command-line-utility)
 * [Config Parser (pynag.Parsers)](wiki/Config-Parser-%28pynag.Parsers%29)
 * [Model](wiki/Model)
-* [Plugin Usage](wiki/Plugin-Usage)
-* [Using Passive Plugin](wiki/Using-Passive-Plugin)
+* [Writing Plugins](wiki/Writing-Plugins-with-Pynag)
 
 # Development
 * [Release Engineering Howto](wiki/Release-Engineering-Howto)
