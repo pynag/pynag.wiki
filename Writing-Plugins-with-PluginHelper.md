@@ -7,12 +7,17 @@ PluginHelper is a convenience class that removes a lot of the repetition of writ
 Consider this quick boilerplate for 'bare minimum' example on using the PluginHelper. For more description on what on what each statement does, look at the more detailed check_load.py below.
 
 ```
+# Boilerplate code to get started
 from pynag.Plugins import PluginHelper,ok,warning,critical,unknown
 helper = PluginHelper()
 helper.parse_arguments()
+
+# Check logic starts here
 helper.status(warning)
 helper.add_summary("hello world.")
 helper.add_metric("example_perfdata=1;2..5;5..10")
+
+# Exit boilerplate
 helper.check_all_metrics()
 helper.exit()
 ```
