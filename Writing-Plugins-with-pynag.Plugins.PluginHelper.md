@@ -10,6 +10,10 @@ Consider this quick boilerplate for 'bare minimum' example on using the PluginHe
 # Boilerplate code to get started
 from pynag.Plugins import PluginHelper, ok, warning, critical, unknown
 helper = PluginHelper()
+
+# Optionally specify some arguments
+# helper.parser.add_option("-R", help="Reactor you want to monitor", dest="reactor")
+
 helper.parse_arguments()
 
 # Check logic starts here
