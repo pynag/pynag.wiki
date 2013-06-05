@@ -8,7 +8,7 @@ Consider this quick boilerplate for 'bare minimum' example on using the PluginHe
 
 ```
 # Boilerplate code to get started
-from pynag.Plugins import PluginHelper,ok,warning,critical,unknown
+from pynag.Plugins import PluginHelper, ok, warning, critical, unknown
 helper = PluginHelper()
 helper.parse_arguments()
 
