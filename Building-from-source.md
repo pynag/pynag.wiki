@@ -1,6 +1,6 @@
 # Introduction
 
-You can either use the released version from [Downloads](/pynag/pynag/downloads) or clone from git.
+You can either use the released version from [pypi.python.org](http://pypi.python.org/pypi/pynag/) or clone from git.
 
 # Straight from git
 
