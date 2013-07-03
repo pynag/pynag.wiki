@@ -11,10 +11,13 @@ Consider this quick boilerplate for 'bare minimum' example on using the PluginHe
 from pynag.Plugins import PluginHelper, ok, warning, critical, unknown
 helper = PluginHelper()
 
-# Optionally specify some arguments
-# helper.parser.add_option("-R", help="Reactor you want to monitor", dest="reactor")
+# Optionally specify some arguments to your plugin
+# helper.parser.add_option("-H", help="Host to connect to", dest="host", default='localhost')
 
 helper.parse_arguments()
+
+# Any arguments you defined to your plugin can be fetched as helper.options:
+# host_name = helper.options.host
 
 # Check logic starts here
 helper.status(warning)
