@@ -1,42 +1,35 @@
-# Introduction
+Please note. It is preferred to install pynag via packages instead of building from source. Only install from source if you need the latest version straight from git or if you are helping with the development of pynag.
 
-You can either use the released version from [pypi.python.org](http://pypi.python.org/pypi/pynag/) or clone from git.
+```
+# on redhat systems
+yum install pynag
 
-# Straight from git
+# on debian systems
+apt-get install pynag
 
+# install via pip:
+pip install pynag
+```
+
+### Install from git
+
+```
 ## Clone the code from git
-```
 git clone git://github.com/pynag/pynag.git 
-```
-
 ## Build the source
-```
 cd pynag
 python setup.py build
-```
-
 ## Install
-```
 sudo python setup.py install
 ```
 
-# From released tarball
 
-## Download the source code
-Find the most recent tarball from [pypi.python.org](http://pypi.python.org/pypi/pynag/), today [pynag-0.5.0.tar.gz](http://pypi.python.org/packages/source/p/pynag/pynag-0.5.0.tar.gz)
-eg:
+### Install from released tarball
+Download the most recent tarball from [pypi.python.org](http://pypi.python.org/pypi/pynag/)
 ```
-wget http://pypi.python.org/packages/source/p/pynag/pynag-0.5.0.tar.gz
-```
-
+wget http://pypi.python.org/packages/source/p/pynag/pynag-0.6.0.tar.gz
 ## Build the source
-```
-cd pynag-0.5.0
+cd pynag-0.6.0
 python setup.py build
-```
-
-## Install
-```
 sudo python setup.py install
 ```
-
