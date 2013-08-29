@@ -71,5 +71,10 @@ Edit pynag listing
 ## Update wiki
 https://github.com/pynag/pynag/wiki/Building-from-source
 
+## Update pynag.org
+* Link containing Latest version
+* News section, http://pynag.org/#news
+
+
 ## Post to pynag-discuss
 Send an e-mail to pynag-discuss outlining changes made.
