@@ -22,7 +22,7 @@ vim debian.upstream/changelog
 ```
 VERSION_NUMBER=0.7.0
 RELEASE=1
-git tag pynag-$VERSION_NUMBER-$RELEASE
+git tag -a pynag-$VERSION_NUMBER-$RELEASE -m "New version released"
 echo "$VERSION_NUMBER-$RELEASE /" > rel-eng/packages/pynag
 ```
 
