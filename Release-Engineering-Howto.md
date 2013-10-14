@@ -20,7 +20,10 @@ vim debian.upstream/changelog
 
 ## Tag Release
 ```
-tito tag --no-auto-changelog --use-version=0.#.#
+VERSION_NUMBER=0.7.0
+RELEASE=1
+git tag pynag-$VERSION_NUMBER-$RELEASE
+echo "$VERSION_NUMBER-$RELEASE /" > rel-eng/packages/pynag
 ```
 
 ## Create source tarball and upload to pypi
