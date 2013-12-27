@@ -28,6 +28,8 @@ sudo python setup.py install
 Download the most recent tarball from [pypi.python.org](http://pypi.python.org/pypi/pynag/)
 ```
 wget http://pypi.python.org/packages/source/p/pynag/pynag-0.6.0.tar.gz
+## Extract
+tar xvf pynag-0.6.0.tar.gz
 ## Build the source
 cd pynag-0.6.0
 python setup.py build
