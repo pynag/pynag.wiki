@@ -29,9 +29,9 @@ Download the most recent tarball from [pypi.python.org](http://pypi.python.org/p
 ```
 wget http://pypi.python.org/packages/source/p/pynag/pynag-0.6.0.tar.gz
 ## Extract
-tar xvf pynag-0.6.0.tar.gz
+tar xvf pynag-0.8.3.tar.gz
 ## Build the source
-cd pynag-0.6.0
+cd pynag-0.8.3
 python setup.py build
 sudo python setup.py install
 ```
