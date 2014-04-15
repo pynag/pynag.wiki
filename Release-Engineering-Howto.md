@@ -47,7 +47,7 @@ svn co svn+ssh://palli-guest@svn.debian.org/svn/python-modules/packages/pynag/tr
 cd pynag
 # Download tarball from google code
 mkdir -p ../tarballs
-uscan --force-download --dest-dir ../tarballs
+uscan --force-download --destdir ../tarballs
 # create a new changelog entry
 dch -i 
 # build a test package and then run lintian to make sure everything checks out
