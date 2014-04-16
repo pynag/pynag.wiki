@@ -13,3 +13,4 @@ How to get pynag onto your machine
 
 ### Development
 * [Release Engineering Howto](wiki/Release-Engineering-Howto)
+* [Glossary]
