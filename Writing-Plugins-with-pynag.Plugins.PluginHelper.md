@@ -12,7 +12,7 @@ from pynag.Plugins import PluginHelper, ok, warning, critical, unknown
 helper = PluginHelper()
 
 # Optionally specify some arguments to your plugin
-# helper.parser.add_option("-H", help="Host to connect to", dest="host", default='localhost')
+# helper.parser.add_option("-H", help="Host to connect to (default: %default)", dest="host", default='localhost')
 
 helper.parse_arguments()
 
