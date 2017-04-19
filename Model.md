@@ -64,6 +64,6 @@ from pynag import Model
 
 services = Model.Service.objects.filter(host_name='examplehost')
 for i in services:
-  i.contactgroups = "mycontactgroup"
+  i.contact_groups = "mycontactgroup"
   i.save()
 ```
