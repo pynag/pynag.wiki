@@ -114,7 +114,7 @@ By default pynag add will try to put services next to their host definitions. If
 ## Editing nagios.cfg
 <pre>
 # pynag config --set event_broker_options=1
-# pyang config --get event_broker_options
+# pynag config --get event_broker_options
 </pre>
 
 
